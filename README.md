@@ -1,19 +1,20 @@
 # Network-Endpoint-Threat-Detection
 # 🛡️ Network Intrusion Detection & Automated Response Lab (Mini-SOC)
 
-![Ubuntu](https://shields.io)
-![Suricata](https://shields.io)
-![Python](https://shields.io)
-![MITRE ATT&CK](https://shields.io)
+![Ubuntu](https://ubuntu.com/download)
+![Suricata](https://suricata.io/download/)
+![Python](https://www.python.org/downloads/) 
+![Python](https://nmap.org/download)
+![MITRE ATT&CK](https://attack.mitre.org/)
 
-## 📌 Ringkasan Projek
+## Ringkasan Projek
 Projek ini merupakan simulasi *Security Operations Center* (SOC) dan *Purple Teaming* skala ringan yang dirancang khusus agar berjalan optimal pada perangkat keras terbatas (**Intel Core i3 Gen 3, 8GB RAM**) di atas sistem operasi **Ubuntu Linux**. 
 
 Tujuan utama projek ini adalah mempraktikkan siklus pertahanan siber secara *end-to-end*: mensimulasikan teknik serangan jaringan, menganalisis jejak paket HTTP, menulis *custom detection rules*, memvisualisasikan peringatan, hingga mengotomatisasi pemblokiran IP penyerang (*Active Response*).
 
 ---
 
-## 🏗️ Arsitektur & Komponen Lab
+## Arsitektur & Komponen Lab
 * **Network IDS Engine:** Suricata (memantau antarmuka *loopback* `lo` dengan *Emerging Threats Open* & *Custom Rules*).
 * **SIEM / Alert Visualizer:** EveBox (menggunakan *datastore* SQLite ringan tanpa beban JVM/Elasticsearch).
 * **SOAR / Active Response:** Skrip Python kustom (`scripts/active_response.py`) yang memantau log `eve.json` secara *real-time* dan terintegrasi dengan *firewall* Linux (`ufw`).
@@ -35,7 +36,7 @@ Tujuan utama projek ini adalah mempraktikkan siklus pertahanan siber secara *end
 
 ---
 
-## 🔍 Studi Kasus & Hasil Pengujian
+## Studi Kasus & Hasil Pengujian
 
 ### 1. Detection Engineering: Eksploitasi Web & Anomali User-Agent
 * **Pemetaan MITRE ATT&CK:** `T1190` (Exploit Public-Facing Application) & `T1595` (Active Scanning).
@@ -67,7 +68,7 @@ Tujuan utama projek ini adalah mempraktikkan siklus pertahanan siber secara *end
 
 ---
 
-## 🚀 Cara Menjalankan Lab Ini
+## Cara Menjalankan Lab Ini
 1. **Jalankan Suricata & EveBox:**
    ```bash
    sudo systemctl restart suricata
@@ -85,7 +86,7 @@ Tujuan utama projek ini adalah mempraktikkan siklus pertahanan siber secara *end
 
 ---
 
-## 💡 Pembelajaran Utama (Key Takeaways)
+## Pembelajaran Utama (Key Takeaways)
 * **Resource Optimization:** Memahami cara membangun arsitektur pemantauan keamanan yang efisien di bawah 1GB RAM tanpa bergantung pada *enterprise stack* yang berat.
 * **Traffic Directionality:** Memahami perilaku lalu lintas pada antarmuka *loopback* (`lo`) dan penggunaan *HTTP sticky buffers* pada Suricata untuk mengurangi *false negative*.
 * **Defensive Automation:** Mengimplementasikan logika *safeguard* (*whitelisting* dan *deduplication*) dalam skrip respons otomatis agar tidak mengganggu ketersediaan layanan.
