@@ -50,8 +50,7 @@ Tujuan utama projek ini adalah mempraktikkan siklus pertahanan siber secara *end
   alert http any any <> any any (msg:"ALERT!: User-Agent EvilScanner"; http.user_agent; content:"EvilScanner"; classtype:trojan-activity; sid:1000002; rev:1;)
   ```
 * **Bukti Deteksi (EveBox Dashboard):**
-  *(Ganti nama file gambar di bawah sesuai nama file screenshot EveBox Anda)*
-  ![Bukti Deteksi EveBox](screenshots/01-evebox-alerts.png)
+  ![Bukti Deteksi EveBox](screenshots/Dashboard.png)
 
 ---
 
@@ -63,9 +62,8 @@ Tujuan utama projek ini adalah mempraktikkan siklus pertahanan siber secara *end
   3. Melakukan validasi terhadap daftar `WHITELIST_IPS` (mencegah *self-lockout* pada IP lokal `127.0.0.1`).
   4. Mengeksekusi perintah pemblokiran otomatis pada *firewall* (`sudo ufw insert 1 deny from <IP> to any`).
 * **Bukti Eksekusi Otomatisasi:**
-  *(Ganti nama file gambar di bawah sesuai nama file screenshot terminal Python Anda)*
-  ![Bukti Active Response](screenshots/02-soar-response.png)
-
+  ![ATTACK-SIMULATION](screenshots/script.png)
+  ![ALERT ON DASHBOARD](screenshots/alert.png)
 ---
 
 ## Cara Menjalankan Lab Ini
@@ -81,7 +79,7 @@ Tujuan utama projek ini adalah mempraktikkan siklus pertahanan siber secara *end
 3. **Jalankan Simulasi Serangan:**
    ```bash
    python3 -m http.server 8000
-   curl -A "EvilScanner/1.0" http://127.0.0
+   curl -A "EvilScanner/1.0" http://127.0.1
    ```
 
 ---
