@@ -1,12 +1,12 @@
 # Network-Endpoint-Threat-Detection
-# 🛡️ Network Intrusion Detection & Automated Response Lab (Mini-SOC)
+# Network Intrusion Detection & Automated Response Lab (Mini-SOC)
 
-![Ubuntu](https://img.shields.io/ubuntu/v/:packageName)
-![Suricata](assets/suricata.png) 
-![EVEBox](assets/evebox.png)
-![SQL LITE](assets/sqlite.png)
-![Python](https://img.shields.io/pypi/pyversions/:packageName)
-![MITRE ATT&CK](assets/mitreatt&ck.png)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-20.04+-E95420?logo=ubuntu&logoColor=white)
+![Suricata](https://img.shields.io/badge/Suricata-7.0.0-EF3B2D) 
+![EVEBox](https://img.shields.io/badge/EVEBox-1.x-blue?logo=ebox&logoColor=white)
+![SQL LITE](https://img.shields.io/badge/MITRE-ATT%26CK-red)
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE-ATT%26CK-red)
 
 ## Ringkasan Projek
 Projek ini merupakan simulasi *Security Operations Center* (SOC) dan *Purple Teaming* skala ringan yang dirancang khusus agar berjalan optimal pada perangkat keras terbatas (**Intel Core i3 Gen 3, 8GB RAM**) di atas sistem operasi **Ubuntu Linux**. 
