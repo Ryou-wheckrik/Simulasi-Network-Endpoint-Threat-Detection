@@ -4,7 +4,7 @@
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-20.04+-E95420?logo=ubuntu&logoColor=white)
 ![Suricata](https://img.shields.io/badge/Suricata-7.0.0-EF3B2D) 
 ![EVEBox](https://img.shields.io/badge/EVEBox-1.x-blue?logo=ebox&logoColor=white)
-![SQL LITE](https://img.shields.io/badge/MITRE-ATT%26CK-red)
+![SQL LITE](https://img.shields.io/badge/SQL-LITE-red)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![MITRE ATT&CK](https://img.shields.io/badge/MITRE-ATT%26CK-red)
 
